@@ -1,7 +1,5 @@
 # MyAwesomeEDA Usage Guide
 
-<img src='https://github.com/iliapopov17/MyAwesomeEDA/blob/main/imgs/MyAwesomeEDA_simple.png' width="20%">
-
 ## Installation
 
 ```bash
