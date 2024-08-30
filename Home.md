@@ -3,11 +3,7 @@
 ## Installation
 
 ```bash
-git clone https://github.com/iliapopov17/MyAwesomeEDA.git && cd MyAwesomeEDA
-```
-
-```bash
-pip install -r requirements.txt
+pip install myawesomeeda
 ```
 
 ## Usage Guide
